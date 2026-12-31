@@ -1,0 +1,4 @@
+what are context managers in python?
+A context manager implements two methods:
+- __enter__() – runs when entering the with block.
+- __exit__() – runs when leaving the block, including when an exception occurs.
